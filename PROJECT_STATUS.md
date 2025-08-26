@@ -41,6 +41,13 @@ Com base nas instruções fornecidas, as seguintes configurações e implementa�
     *   Um arquivo `docker-compose.yml` foi criado para facilitar a configuração de um banco de dados PostgreSQL local.
     *   O arquivo `.env` no backend foi atualizado para usar a porta do Docker Compose (5433).
 
+*   **Funcionalidades do Frontend:**
+    *   **Messaging:** Estrutura inicial para funcionalidades de mensagens, incluindo componentes para entrada e listagem de mensagens, e integração com a API.
+    *   **Payment Management:** Estrutura inicial para gerenciamento de pagamentos, com componentes para formulário e listagem de pagamentos, e integração com a API.
+    *   **Progress Tracking:** Estrutura inicial para acompanhamento de progresso, com componentes para formulário de entrada e histórico de progresso, e integração com a API.
+    *   **Students:** Estrutura inicial para gerenciamento de alunos, incluindo componentes para formulário e listagem de alunos, e integração com a API.
+    *   **Workout Plans:** Estrutura inicial para gerenciamento de planos de treino, com componentes para formulário e listagem de planos de treino, e integração com a API.
+
 ## 2. Próximos Passos e Tarefas Pendentes
 
 Para continuar o desenvolvimento do projeto, as seguintes tarefas ainda precisam ser implementadas ou aprimoradas:

@@ -30,3 +30,7 @@ yarn-error.log*
 
 ##docs
 /Docs_instructions
+
+
+#Ignore vscode AI rules
+.github/instructions/codacy.instructions.md
